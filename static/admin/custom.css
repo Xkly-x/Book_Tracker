@@ -1,0 +1,38 @@
+/* ======== CUSTOM ADMIN STYLE ======== */
+
+:root {
+    --admin-bg: #1a1a2e;
+    --accent: #00ffff;
+}
+#header {
+    background-color: var(--admin-bg) !important;
+    color: white;
+    border-bottom: 3px solid var(--accent);
+}
+
+#branding h1 a {
+    color: var(--accent) !important;
+    font-weight: 700;
+}
+
+div.breadcrumbs {
+    background-color: #16213e !important;
+    color: white !important;
+}
+
+.module caption {
+    background-color: #0f3460 !important;
+    color: #fff !important;
+    font-weight: bold;
+}
+
+.submit-row input {
+    background: var(--accent) !important;
+    color: #000 !important;
+    border: none !important;
+    font-weight: 600;
+}
+
+a:link, a:visited {
+    color: var(--accent) !important;
+}
